@@ -100,7 +100,7 @@
                 <button class="nav-link active" id="crtez_model-tab" data-bs-toggle="tab" data-bs-target="#crtez_model" type="button" role="tab" aria-controls="crtez_model" aria-selected="true">Цртеж и моделирање</button>
               </li>
               <li class="nav-item" role="presentation">
-                <button class="nav-link disabled" id="polygon_CAM-tab" data-bs-toggle="tab" data-bs-target="#polygon_CAM" type="button" role="tab" aria-controls="polygon_CAM" aria-selected="false">CAM</button>
+                <button class="nav-link" id="polygon_CAM-tab" data-bs-toggle="tab" data-bs-target="#polygon_CAM" type="button" role="tab" aria-controls="polygon_CAM" aria-selected="false">CAM</button>
               </li>
             </ul>
             <div class="tab-content" id="polygon_TabContent">
@@ -282,8 +282,25 @@
                     </h2>
                     <div id="collapse_polygon_CAM_setup_tutorial" class="accordion-collapse collapse show" aria-labelledby="polygon_CAM_setup_tutorial" data-bs-parent="#sw_tutorial">
                       <div class="accordion-body">
-                        <div class="card ratio ratio-16x9">
-                          
+                        <ul class="nav nav-tabs" id="Definisanje_osnovnih_elemenata_CAD_CAM_programa_Tab" role="tablist">
+                          <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="kontura_osnovni_patametri-tab" data-bs-toggle="tab" data-bs-target="#kontura_osnovni_patametri" type="button" role="tab" aria-controls="kontura_osnovni_patametri" aria-selected="true">Контура</button>
+                          </li>
+                          <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="polygon_osnovni_parametri-tab" data-bs-toggle="tab" data-bs-target="#polygon_osnovni_parametri" type="button" role="tab" aria-controls="polygon_osnovni_parametri" aria-selected="false">Polygon</button>
+                          </li>
+                        </ul>
+                        <div class="tab-content" id="Definisanje_osnovnih_elemenata_CAD_CAM_programa_TabContent">
+                          <div class="tab-pane show active" id="kontura_osnovni_patametri" role="tabpanel" aria-labelledby="kontura_osnovni_patametri-tab">
+                            <div class="card ratio ratio-16x9">
+                              <iframe width="560" height="315" src="https://www.youtube.com/embed/gsY5UnwbRPI?si=KoFKfE4HvGwoOYWN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>                            
+                          </div>
+                          <div class="tab-pane" id="polygon_osnovni_parametri" role="tabpanel" aria-labelledby="polygon_osnovni_parametri-tab">
+                            <div class="card ratio ratio-16x9">
+                              <iframe width="560" height="315" src="https://www.youtube.com/embed/xoTKRzYvZeY?si=SjaHLBgr9-DRlklr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -296,15 +313,32 @@
                     </h2>
                     <div id="collapse_polygon_Extract_MF_tutorial" class="accordion-collapse collapse" aria-labelledby="polygon_Extract_MF_tutorial" data-bs-parent="#sw_tutorial">
                       <div class="accordion-body">
-                        <div class="card ratio ratio-16x9">
-                          
+                        <ul class="nav nav-tabs" id="Extract_MF_Tab" role="tablist">
+                          <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="kontura_extract_MF-tab" data-bs-toggle="tab" data-bs-target="#kontura_extract_MF" type="button" role="tab" aria-controls="kontura_extract_MF" aria-selected="true">Контура</button>
+                          </li>
+                          <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="polygon_extract_machinable_features-tab" data-bs-toggle="tab" data-bs-target="#polygon_extract_machinable_features" type="button" role="tab" aria-controls="polygon_extract_machinable_features" aria-selected="false">Polygon</button>
+                          </li>
+                        </ul>
+                        <div class="tab-content" id="Extract_MF_TabContent">
+                          <div class="tab-pane show active" id="kontura_extract_MF" role="tabpanel" aria-labelledby="kontura_extract_MF-tab">
+                            <div class="card ratio ratio-16x9">
+                              <iframe width="560" height="315" src="https://www.youtube.com/embed/Xb0Udyo-wQk?si=TiZUyVIfc6WROrxi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>                            
+                          </div>
+                          <div class="tab-pane" id="polygon_extract_machinable_features" role="tabpanel" aria-labelledby="polygon_extract_machinable_features-tab">
+                            <div class="card ratio ratio-16x9">
+                              <iframe width="560" height="315" src="https://www.youtube.com/embed/kOS1uhlzQtM?si=ELHgvQvxI-Ywvkz_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                          </div>
                         </div>
                       </div>
                     </div>
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_Generate_OP_for_Open_Pocket">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Generate_OP_for_Open_Pocket" aria-expanded="true" aria-controls="collapse_polygon_Generate_OP_for_Open_Pocket">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Generate_OP_for_Open_Pocket" aria-expanded="true" aria-controls="collapse_polygon_Generate_OP_for_Open_Pocket">
                         Generate Operation Plan for Open Pocket Feature:
                       </button>
                     </h2>
@@ -318,7 +352,7 @@
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_Post_Process_for_Open_Pocket">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_for_Open_Pocket" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_for_Open_Pocket">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_for_Open_Pocket" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_for_Open_Pocket">
                         Post Process for Open Pocket Feature:
                       </button>
                     </h2>
@@ -332,7 +366,7 @@
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_GOP_CP_tutorial">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_GOP_CP_tutorial" aria-expanded="true" aria-controls="collapse_polygon_GOP_CP_tutorial">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_GOP_CP_tutorial" aria-expanded="true" aria-controls="collapse_polygon_GOP_CP_tutorial">
                         Generate Operation Plan for Circular Pocket Feature:
                       </button>
                     </h2>
@@ -346,7 +380,7 @@
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_Post_Process_CP_tutorial">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_CP_tutorial" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_CP_tutorial">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_CP_tutorial" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_CP_tutorial">
                         Post Process for Circular Pocket Feature:
                       </button>
                     </h2>
@@ -391,7 +425,7 @@
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_GOP_Chamfer_2_45_deg">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_GOP_Chamfer_2_45_deg" aria-expanded="true" aria-controls="collapse_polygon_GOP_Chamfer_2_45_deg">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_GOP_Chamfer_2_45_deg" aria-expanded="true" aria-controls="collapse_polygon_GOP_Chamfer_2_45_deg">
                         Generate Operation Plan for Chamfer 2x45&deg; Feature:
                       </button>
                     </h2>
@@ -405,7 +439,7 @@
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_Post_Process_Chamfer_2_45">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_Chamfer_2_45" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_Chamfer_2_45">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_Chamfer_2_45" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_Chamfer_2_45">
                         Post Process for Chamfer 2x45&deg; Feature:
                       </button>
                     </h2>
@@ -419,7 +453,7 @@
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_GOP_Chamfer_1_45_deg">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_GOP_Chamfer_1_45_deg" aria-expanded="true" aria-controls="collapse_polygon_GOP_Chamfer_1_45_deg">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_GOP_Chamfer_1_45_deg" aria-expanded="true" aria-controls="collapse_polygon_GOP_Chamfer_1_45_deg">
                         Generate Operation Plan for Chamfer 1x45&deg; Feature:
                       </button>
                     </h2>
@@ -433,7 +467,7 @@
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_Post_Process_Chamfer_1_45">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_Chamfer_1_45" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_Chamfer_1_45">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_Chamfer_1_45" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_Chamfer_1_45">
                         Post Process for Chamfer 1x45&deg; Feature:
                       </button>
                     </h2>
@@ -478,7 +512,7 @@
                   </div>
                   <div class="accordion-item">
                     <h2 class="accordion-header" id="polygon_Post_Process_tutorial">
-                      <button class="btn accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_tutorial" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_tutorial">
+                      <button class="btn accordion-button disabled" type="button" data-bs-toggle="collapse" data-bs-target="#collapse_polygon_Post_Process_tutorial" aria-expanded="true" aria-controls="collapse_polygon_Post_Process_tutorial">
                         Post Process...:
                       </button>
                     </h2>
